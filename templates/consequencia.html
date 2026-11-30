@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div class="container">
+
+        <h1>O PREÇO DA AMBIÇÃO</h1>
+
+        {% if escolha == 'sim' %}
+
+        <h2>Você aceitou a proposta!</h2>
+
+        <p>
+            A possibilidade de uma fortuna falou mais alto.
+            Agora você terá que lidar com as consequências
+        </p>
+
+        <p>
+            Mas será que a riqueza realmente trará felicidade?
+        </p>
+
+        {% else %}
+
+        <h2>Você recusou a proposta!</h2>
+
+        <p>
+            Você decidiu não trocar uma vida humana por riqueza.
+        </p>
+
+        <p>
+            Mas será que conseguiria resistir à tentação
+            se tivesse outra oportunidade?
+        </p>
+
+        {% endif %}
+        <a href="/quiz" class="botao">
+            CONTINUAR A JORNADA
+        </a>
+        <a href="/" class="botao">VOLTAR AO INÍCIO</a>
+
+    </div>
+</body>
+</html>

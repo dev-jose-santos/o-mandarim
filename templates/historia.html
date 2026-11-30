@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Escolha</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>O MANDARIM</h1>
+        <h2>Uma proposta misteriosa</h2>
+
+        <p>
+            Você é Teodoro, um funcionário público que vive em Lisboa.
+            Sua vida é simples e você sonha com uma situação financeira melhor.
+        </p>
+
+        <p>
+            Certo dia, encontra uma proposta extraordinária:
+            tocar uma campainha que causaria a morte de um mandarim
+            desconhecido, fazendo com que toda a fortuna dele
+            passasse para você.
+        </p>
+
+        <p>
+            Você está diante de uma decisão que pode mudar sua vida.
+        </p>
+
+        <h2>O que você decide fazer?</h2>
+
+        <form action="/decisao" method="POST">
+
+            <button type="submit" name="escolha" value="sim" class="botao">
+                ACEITAR A PROPOSTA
+            </button>
+
+            <button type="submit" name="escolha" value="nao" class="botao">
+                RECUSAR A PROPOSTA
+            </button>
+
+        </form>
+    </div>
+</body>
+</html>

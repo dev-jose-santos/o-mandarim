@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+<body>
+    <div class="container">
+        <h1>FIM DA JORNADA</h1>
+        <h2>Seu resultado</h2>
+
+        <p>
+            Você acertou {{ pontos }} de {{ total }} perguntas!
+        </p>
+
+        {% if pontos == total %}
+
+        <h2>Excelente conhecimento!</h2>
+
+        {% elif pontos >= total * 0.6 %}
+
+        <h2>Muito bem!</h2>
+
+        {% else %}
+
+        <h2>Continue estudando a obra!</h2>
+
+        {% endif %}
+
+        <a href="/" class="botao">JOGAR NOVAMENTE</a>
+
+    </div>
+</body>
+</html>
